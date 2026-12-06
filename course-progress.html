@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Progress">
+<meta name="theme-color" content="#F6F4EF">
+<title>Course Progress</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F4EF;--ink:#1E3A2B;--body:#3E3B36;--muted:#6B6760;--rule:#E2DDD3;--plan:#A9A193;--line:#2F5D50;--serif:Newsreader,Georgia,serif;--sans:Inter,-apple-system,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+main{max-width:440px;margin:0 auto;min-height:100dvh;display:flex;flex-direction:column;gap:26px;
+  padding:calc(env(safe-area-inset-top) + 28px) 28px calc(env(safe-area-inset-bottom) + 24px)}
+p{margin:0}
+.eyebrow{font-size:13px;color:var(--muted)}
+h1{margin:10px 0 10px;font-family:var(--serif);font-weight:400;font-size:46px;line-height:1.05;letter-spacing:-.01em}
+.sub{font-size:16px;line-height:1.4;color:var(--body)}
+.sub strong{font-weight:600;color:var(--ink)}
+.note{font-size:13px;line-height:1.45;font-style:italic;color:var(--muted);border:1px solid var(--rule);border-radius:12px;padding:12px 14px}
+#chart{display:block;width:100%;height:auto;overflow:visible}
+.axis{position:relative;height:16px;margin-top:10px;font-size:12px;color:var(--body)}
+.axis span{position:absolute;top:0;white-space:nowrap}
+.legend{display:flex;flex-direction:column;gap:4px;margin-top:8px;font-size:12px;font-style:italic;color:var(--muted)}
+.legend div{display:flex;align-items:center;gap:10px}
+.legend svg{flex:none;display:block}
+.count{display:flex;justify-content:space-between;align-items:baseline}
+.count label{font-size:13px;color:var(--muted)}
+.count output{font-family:var(--serif);font-size:30px}
+.count output span{font-size:17px;color:var(--muted)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:#D6D0C4}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--ink);margin-top:-13px;border:0}
+input[type=range]::-moz-range-track{height:2px;background:#D6D0C4}
+input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--ink);border:0}
+.hint{font-size:12px;color:var(--muted)}
+.btn{display:block;width:100%;margin-top:10px;height:52px;border:0;border-radius:26px;background:var(--ink);color:var(--bg);font:500 15px var(--sans);cursor:pointer}
+.btn:active{opacity:.85}
+.rows{font-size:15px;border-bottom:1px solid var(--rule)}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-top:1px solid var(--rule)}
+.row>span:first-child{color:var(--muted)}
+.row strong{font-weight:600}
+.saved{margin-top:auto;text-align:center;font-size:12px;color:var(--muted)}
+details{font-size:14px;color:var(--body)}
+summary{list-style:none;text-align:center;font-size:12px;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px 0}
+summary::-webkit-details-marker{display:none}
+.panel{display:flex;flex-direction:column;gap:14px;margin-top:12px}
+.history{margin:0;padding:0;list-style:none}
+.history li{display:flex;justify-content:space-between;padding:8px 0;border-top:1px solid var(--rule)}
+.link{background:none;border:0;padding:0;font:inherit;font-size:14px;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px;text-align:left}
+textarea{width:100%;min-height:72px;border:1px solid var(--rule);border-radius:10px;background:#FBFAF7;color:var(--ink);font:13px/1.4 ui-monospace,Menlo,monospace;padding:10px}
+.msg{font-size:13px;color:var(--line);min-height:18px}
+@media (prefers-reduced-motion:no-preference){.btn{transition:opacity .15s}}
+</style>
+</head>
+<body>
+<main>
+  <p class="note" id="installNote" hidden>To keep your progress saved, add this page to your Home Screen (Share, then Add to Home Screen) and always open it from that icon.</p>
+
+  <header>
+    <p class="eyebrow" id="eyebrow"></p>
+    <h1 id="status">&nbsp;</h1>
+    <p class="sub" id="sub">&nbsp;</p>
+  </header>
+
+  <section class="chart" aria-label="Progress chart">
+    <svg id="chart" viewBox="0 0 340 140" role="img" aria-label="Planned progress compared with check-ins"></svg>
+    <div class="axis" id="axis"></div>
+    <div class="legend">
+      <div><svg width="28" height="8" viewBox="0 0 28 8" aria-hidden="true"><path d="M0 4 H28" stroke="#A9A193" stroke-width="1" stroke-dasharray="3 4"/></svg><span>Dashed line: planned progress</span></div>
+      <div><svg width="28" height="8" viewBox="0 0 28 8" aria-hidden="true"><path d="M0 4 H28" stroke="#2F5D50" stroke-width="1.75"/><circle cx="6" cy="4" r="2.5" fill="#2F5D50"/><circle cx="22" cy="4" r="2.5" fill="#2F5D50"/></svg><span>Solid dotted line: actual progress</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="count">
+      <label for="units">Units completed</label>
+      <output id="countOut" for="units"></output>
+    </div>
+    <input id="units" type="range" min="0" step="0.25">
+    <p class="hint">Count a unit in progress in quarters.</p>
+    <button class="btn" id="save" type="button">Save check-in</button>
+  </section>
+
+  <section class="rows">
+    <div class="row"><span>Today</span><strong id="today"></strong></div>
+    <div class="row"><span id="curLabel">This unit</span><span id="curDue"></span></div>
+    <div class="row"><span id="nextLabel">Next unit</span><span id="nextDue"></span></div>
+    <div class="row"><span id="leftLabel">Days left</span><strong id="daysLeft"></strong></div>
+  </section>
+
+  <div>
+    <p class="saved" id="saved"></p>
+    <details>
+      <summary>History and backup</summary>
+      <div class="panel">
+        <ul class="history" id="history"></ul>
+        <button class="link" id="undo" type="button">Remove last check-in</button>
+        <button class="link" id="copy" type="button">Copy backup code</button>
+        <label class="hint" for="restoreBox">To restore, paste a backup code here:</label>
+        <textarea id="restoreBox" autocomplete="off" autocorrect="off" spellcheck="false"></textarea>
+        <button class="link" id="restore" type="button">Restore from code</button>
+        <p class="msg" id="msg" role="status"></p>
+      </div>
+    </details>
+  </div>
+</main>
+
+<script>
+/* ---------- Settings: edit these if the course plan changes ---------- */
+const CONFIG = {
+  totalUnits: 12,
+  startDate: '2026-12-06',   // first day of the new plan
+  startDone: 4,              // units fully finished on that day
+  targetDate: '2027-03-15',  // aim to finish by this date
+  deadlineDate: '2027-03-31',// extended course deadline
+  storageKey: 'course-progress-v1'
+};
+/* -------------------------------------------------------------------- */
+
+const DAY = 86400000;
+const $ = (id) => document.getElementById(id);
+const parse = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const iso = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const diffDays = (a, b) => Math.round((b - a) / DAY);
+const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + Math.round(n));
+const fmt = (d) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+const fmtUnits = (v) => {
+  const w = Math.floor(v + 1e-9), f = Math.round((v - w) * 4);
+  return (w || !f ? String(w) : '') + ['', '¼', '½', '¾'][f];
+};
+
+const params = new URLSearchParams(location.search);
+const PREVIEW = params.has('date');           // ?date=2027-01-18 previews another day without saving
+const TODAY = (() => { const d = PREVIEW ? parse(params.get('date')) : new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); })();
+
+const START = parse(CONFIG.startDate), TARGET = parse(CONFIG.targetDate), DEADLINE = parse(CONFIG.deadlineDate);
+const T = CONFIG.totalUnits;
+
+function baseline() { return { checkins: [{ date: CONFIG.startDate, done: CONFIG.startDone }] }; }
+function valid(v) {
+  return v && Array.isArray(v.checkins) && v.checkins.length &&
+    v.checkins.every((c) => typeof c.date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(c.date) && typeof c.done === 'number' && c.done >= 0 && c.done <= T);
+}
+function load() {
+  if (PREVIEW) return baseline();
+  try { const v = JSON.parse(localStorage.getItem(CONFIG.storageKey)); if (valid(v)) return v; } catch (e) {}
+  return baseline();
+}
+function store() {
+  if (PREVIEW) return true;
+  try { localStorage.setItem(CONFIG.storageKey, JSON.stringify(state)); return true; } catch (e) { return false; }
+}
+
+let state = load();
+const sorted = () => state.checkins.slice().sort((a, b) => a.date.localeCompare(b.date));
+const last = () => { const s = sorted(); return s[s.length - 1]; };
+
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+const standalone = window.navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches;
+$('installNote').hidden = standalone;
+
+const slider = $('units');
+slider.max = T;
+slider.value = last().done;
+
+function planAt(d) {
+  const span = diffDays(START, TARGET), t = Math.min(Math.max(diffDays(START, d), 0), span);
+  return CONFIG.startDone + (T - CONFIG.startDone) * t / span;
+}
+
+function compute(cur) {
+  const left = T - cur;
+  const hist = sorted().filter((c) => parse(c.date) <= TODAY);
+  // Pace over the last 4 weeks, or since the start if the plan is younger than that.
+  const cutoff = addDays(TODAY, -28);
+  let ref = hist[0];
+  for (const c of hist) if (parse(c.date) <= cutoff) ref = c;
+  const elapsed = diffDays(parse(ref.date), TODAY);
+  let status, prefix = '', bold = '';
+  if (left <= 0) { status = 'Finished'; prefix = 'All ' + T + ' units complete.'; }
+  else if (elapsed < 7) {
+    const gap = cur - planAt(TODAY);
+    status = gap >= 1 ? 'Ahead' : gap >= -0.25 ? 'On pace' : 'Behind plan';
+    prefix = 'Projected finish appears after a week of check-ins.';
+  } else {
+    const pace = (cur - ref.done) / elapsed;
+    if (pace <= 0) { status = 'Increase pace'; prefix = 'No progress recorded in the last ' + (elapsed >= 28 ? 'four weeks.' : elapsed + ' days.'); }
+    else {
+      const proj = addDays(TODAY, left / pace);
+      prefix = 'Projected finish: ';
+      bold = diffDays(DEADLINE, proj) > 45 ? 'after ' + addDays(DEADLINE, 30).toLocaleDateString('en-US', { month: 'long' }) : fmt(proj);
+      status = proj <= addDays(TARGET, -7) ? 'Ahead' : proj <= TARGET ? 'On pace' : proj <= DEADLINE ? 'Slightly behind' : 'Increase pace';
+    }
+  }
+  // Targets: spread the remaining work evenly up to the target date (or the deadline once the target has passed).
+  const end = TODAY < TARGET ? TARGET : DEADLINE;
+  const span = Math.max(diffDays(TODAY, end), 0);
+  let curUnit = null, curDue = null, nextUnit = null, nextDue = null;
+  if (left > 0 && span > 0) {
+    const per = span / left;
+    curUnit = Math.floor(cur + 1e-9) + 1;
+    const rem = curUnit - cur;
+    const cd = addDays(TODAY, rem * per);
+    curDue = cd;
+    if (curUnit < T) { nextUnit = curUnit + 1; nextDue = addDays(TODAY, (rem + 1) * per); }
+  }
+  return { status, prefix, bold, curUnit, curDue, nextUnit, nextDue, end };
+}
+
+function dueText(d) {
+  if (!d) return '—';
+  const n = diffDays(TODAY, d);
+  return n <= 0 ? '<strong>Today</strong>' : 'Finish by <strong>' + fmt(d) + '</strong>';
+}
+
+function drawChart(cur) {
+  const W = 340, H = 140;
+  const xEnd = TODAY > TARGET ? DEADLINE : TARGET;
+  const total = diffDays(START, xEnd);
+  const X = (d) => +(Math.min(Math.max(diffDays(START, d), 0), total) / total * W).toFixed(1);
+  const Y = (u) => +(H - u / T * H).toFixed(1);
+  const ns = 'http://www.w3.org/2000/svg';
+  let svg = '';
+  // month lines
+  const months = [];
+  for (let m = new Date(START.getFullYear(), START.getMonth() + 1, 1); m < xEnd; m = new Date(m.getFullYear(), m.getMonth() + 1, 1)) months.push(m);
+  svg += '<path d="' + months.map((m) => 'M' + X(m) + ' 0 V' + H).join(' ') + '" stroke="#ECE8E0" stroke-width="1"/>';
+  // today
+  const tx = X(TODAY);
+  svg += '<line x1="' + tx + '" y1="0" x2="' + tx + '" y2="' + H + '" stroke="#D6D0C4" stroke-width="1"/>';
+  // plan
+  svg += '<path d="M0 ' + Y(CONFIG.startDone) + ' L' + X(TARGET) + ' ' + Y(T) + (xEnd > TARGET ? ' L' + W + ' ' + Y(T) : '') + '" stroke="#A9A193" stroke-width="1" stroke-dasharray="3 4" fill="none"/>';
+  // actual
+  const pts = sorted().filter((c) => parse(c.date) <= TODAY).map((c) => [X(parse(c.date)), Y(c.done)]);
+  const lp = pts[pts.length - 1];
+  const nowPt = [tx, Y(cur)];
+  const line = (lp[0] === nowPt[0]) ? pts.slice(0, -1).concat([nowPt]) : pts.concat([nowPt]);
+  svg += '<path d="' + line.map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + p[1]).join(' ') + '" stroke="#2F5D50" stroke-width="1.75" fill="none" stroke-linejoin="round"/>';
+  svg += line.slice(0, -1).map((p) => '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="2.5" fill="#2F5D50"/>').join('');
+  svg += '<circle cx="' + nowPt[0] + '" cy="' + nowPt[1] + '" r="5" fill="#F6F4EF" stroke="#2F5D50" stroke-width="2"/>';
+  $('chart').innerHTML = svg;
+  // axis labels
+  const pct = (d) => diffDays(START, d) / total * 100;
+  let ax = '<span style="left:0">' + fmt(START) + '</span>';
+  months.forEach((m) => { const p = pct(m); if (p > 13 && p < 80) ax += '<span style="left:' + p.toFixed(2) + '%;transform:translateX(-50%)">' + fmt(m) + '</span>'; });
+  ax += '<span style="right:0">' + fmt(xEnd) + '</span>';
+  $('axis').innerHTML = ax;
+}
+
+function render() {
+  const cur = Number(slider.value);
+  const r = compute(cur);
+  $('eyebrow').textContent = 'Course progress · Finish by ' + fmt(TARGET);
+  $('status').textContent = r.status;
+  $('sub').innerHTML = r.prefix + (r.bold ? '<strong>' + r.bold + '</strong>' : '');
+  $('countOut').innerHTML = fmtUnits(cur) + '<span> / ' + T + '</span>';
+  $('today').textContent = fmt(TODAY);
+  $('curLabel').textContent = r.curUnit ? 'This unit (' + r.curUnit + ')' : 'This unit';
+  $('curDue').innerHTML = dueText(r.curDue);
+  $('nextLabel').textContent = r.nextUnit ? 'Next unit (' + r.nextUnit + ')' : 'Next unit';
+  $('nextDue').innerHTML = dueText(r.nextDue);
+  $('leftLabel').textContent = 'Days left to ' + fmt(r.end);
+  $('daysLeft').textContent = Math.max(diffDays(TODAY, r.end), 0);
+  const l = last();
+  $('saved').textContent = 'Last saved ' + fmt(parse(l.date)) + ' · ' + fmtUnits(l.done) + (l.done === 1 ? ' unit' : ' units') + (PREVIEW ? ' (preview, not saved)' : '');
+  $('history').innerHTML = sorted().slice().reverse().map((c) => '<li><span>' + fmt(parse(c.date)) + '</span><span>' + fmtUnits(c.done) + ' / ' + T + '</span></li>').join('');
+  $('undo').hidden = state.checkins.length < 2;
+  drawChart(cur);
+}
+
+const say = (t) => { $('msg').textContent = t; };
+
+slider.addEventListener('input', render);
+$('save').addEventListener('click', () => {
+  const d = iso(TODAY), done = Number(slider.value);
+  const i = state.checkins.findIndex((c) => c.date === d);
+  if (i >= 0) state.checkins[i].done = done; else state.checkins.push({ date: d, done });
+  const btn = $('save');
+  btn.textContent = store() ? 'Saved' : 'Could not save on this device';
+  setTimeout(() => { btn.textContent = 'Save check-in'; }, 1600);
+  render();
+});
+$('undo').addEventListener('click', () => {
+  if (state.checkins.length < 2) return;
+  const s = sorted(); s.pop(); state.checkins = s;
+  store(); slider.value = last().done; say('Last check-in removed.'); render();
+});
+$('copy').addEventListener('click', async () => {
+  const code = btoa(JSON.stringify(state));
+  try { await navigator.clipboard.writeText(code); say('Backup code copied. Paste it somewhere safe, like Notes.'); }
+  catch (e) { $('restoreBox').value = code; say('Copy the code shown in the box above.'); }
+});
+$('restore').addEventListener('click', () => {
+  try {
+    const v = JSON.parse(atob($('restoreBox').value.trim()));
+    if (!valid(v)) throw new Error();
+    state = { checkins: v.checkins };
+    store(); slider.value = last().done; $('restoreBox').value = ''; say('Progress restored.'); render();
+  } catch (e) { say('That code could not be read. Check that it was pasted in full.'); }
+});
+
+render();
+</script>
+</body>
+</html>
